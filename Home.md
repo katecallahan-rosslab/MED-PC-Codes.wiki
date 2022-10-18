@@ -1,0 +1,3 @@
+Welcome to the MED-PC-Codes wiki!
+This folder contains 6 different MED PC Medstate Notation codes for fixed ratios 1-5 and progressive ratio. All codes have been adapted from the Med Associates, Inc. free repository, and the copyright has been included in the comments. I have optimized these codes for our mouse operant chambers in order to record all useful information while printing the simplest data file that can be easily analyzed as a .csv. 
+All files allow for the creation of a GUI that can be used to manipulate experiment settings - such as experiment length, maximum rewards allowed, and time reward is available (such as for liquid dippers). 
